@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+.claude/
+
+# 运行产物
+logs/
+*.log
+
+# 敏感配置（取消注释前请先把 config.ini 从仓库中移除）
+# config.ini
+
+# 大文件 / 模型
+models/
+*.bin
+*.safetensors
