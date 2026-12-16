@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import rapidocr_paddle; print\\('paddle', rapidocr_paddle.__version__\\)\")",
+      "Bash(python -c \"import rapidocr_onnxruntime; print\\('onnx ok'\\)\")",
+      "Bash(python -c \"import paddle; print\\('paddlepaddle', paddle.__version__\\)\")",
+      "Bash(python -m pip install --force-reinstall --no-cache-dir onnxruntime==1.23.2)",
+      "Bash(python -c \"import onnxruntime; print\\('onnxruntime', onnxruntime.__version__\\)\")",
+      "Bash(python -c \"import numpy; print\\('numpy', numpy.__version__\\)\")",
+      "Bash(python -m pip install numpy==1.26.4 --no-cache-dir)",
+      "Read(//d/解压/**)",
+      "Bash(cmd.exe /c \"dir /x D:\\\\\\\\\")",
+      "Bash(find . -maxdepth 4 -name \"config.py\" -path \"*base*\")",
+      "Bash(find . -maxdepth 3 -type d -name \"base\")",
+      "Bash(PYTHONPATH=\"D:/Python/project/eduRAG\" \"D:/Python/Anaconda/envs/edurag/python.exe\" rag_qa/core/vector_store.py)",
+      "Bash(\"D:/Python/Anaconda/envs/edurag/python.exe\" -m py_compile app.py rag_qa/db_util/mysql_client.py)"
+    ]
+  }
+}
